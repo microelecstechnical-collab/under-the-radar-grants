@@ -1,0 +1,112 @@
+[
+  {
+    "id": "g001",
+    "title": "Rural First-Gen STEM Book & Lab Stipend",
+    "organization": "Harrow Valley Community Foundation",
+    "category": "Niche Scholarship",
+    "amount": "$750 – $1,500",
+    "deadline": "2027-01-15",
+    "eligibility": "Students",
+    "summary": "Covers textbooks, lab fees and software licences for first-generation students from towns under 10,000 people who are enrolled in any STEM degree. One-page essay, no GPA cutoff.",
+    "apply_url": "https://example.org/grants/rural-stem-stipend"
+  },
+  {
+    "id": "g002",
+    "title": "Early-Career Conference Travel Fund",
+    "organization": "Society for Open Computational Methods",
+    "category": "Travel Grant",
+    "amount": "Up to $1,200",
+    "deadline": "2027-01-29",
+    "eligibility": "Researchers",
+    "summary": "Pays flights, lodging and registration for PhD students and postdocs presenting a talk or poster at any peer-reviewed computing conference in 2027. Reimbursed within 30 days of travel.",
+    "apply_url": "https://example.org/grants/early-career-travel"
+  },
+  {
+    "id": "g003",
+    "title": "Open-Source Maintainer Micro-Grant",
+    "organization": "Commons Code Collective",
+    "category": "Project Micro-Grant",
+    "amount": "$500 – $2,000",
+    "deadline": "2027-02-12",
+    "eligibility": "Creators & Builders",
+    "summary": "Small no-strings grants for solo maintainers of open-source libraries with real downstream users. Spend it on hosting, testing infrastructure or simply buying back your weekend time.",
+    "apply_url": "https://example.org/grants/oss-maintainer"
+  },
+  {
+    "id": "g004",
+    "title": "Left-Handed Musicians' Scholarship",
+    "organization": "The Sinistral Arts Trust",
+    "category": "Niche Scholarship",
+    "amount": "$1,000",
+    "deadline": "2027-02-26",
+    "eligibility": "Students",
+    "summary": "An oddly specific award for left-handed students studying music performance or composition at any accredited school. Applicants submit a short recording and a 300-word statement.",
+    "apply_url": "https://example.org/grants/left-handed-musicians"
+  },
+  {
+    "id": "g005",
+    "title": "Global South Fieldwork Mobility Grant",
+    "organization": "Meridian Research Exchange",
+    "category": "Travel Grant",
+    "amount": "$1,500 – $4,000",
+    "deadline": "2027-03-10",
+    "eligibility": "Global",
+    "summary": "Funds 2–8 week research visits between institutions in Africa, Asia and Latin America. Open to applicants of any nationality and career stage with a host-institution letter.",
+    "apply_url": "https://example.org/grants/fieldwork-mobility"
+  },
+  {
+    "id": "g006",
+    "title": "Zine & Small-Press Printing Grant",
+    "organization": "Paper Lantern Arts Fund",
+    "category": "Project Micro-Grant",
+    "amount": "$300 – $800",
+    "deadline": "2027-03-24",
+    "eligibility": "Creators & Builders",
+    "summary": "Covers printing and distribution costs for independent zines, comics and chapbooks. First-time publishers are encouraged and no prior sales history is required.",
+    "apply_url": "https://example.org/grants/zine-printing"
+  },
+  {
+    "id": "g007",
+    "title": "Citizen Science Equipment Award",
+    "organization": "Backyard Data Initiative",
+    "category": "Project Micro-Grant",
+    "amount": "Up to $1,000",
+    "deadline": "2027-04-16",
+    "eligibility": "Researchers",
+    "summary": "Buys sensors, microscopes or field kits for independent and community researchers collecting open environmental data. Results must be published under an open licence.",
+    "apply_url": "https://example.org/grants/citizen-science-equipment"
+  },
+  {
+    "id": "g008",
+    "title": "Summer School Attendance Bursary",
+    "organization": "International Federation of Language Learners",
+    "category": "Travel Grant",
+    "amount": "$600 – $2,500",
+    "deadline": "2027-05-21",
+    "eligibility": "Global",
+    "summary": "Covers tuition and travel to any recognised summer language or linguistics school abroad. Priority goes to applicants from countries with low outbound student mobility.",
+    "apply_url": "https://example.org/grants/summer-school-bursary"
+  },
+  {
+    "id": "g009",
+    "title": "Beekeeping & Pollinator Studies Scholarship",
+    "organization": "Golden Comb Agricultural Society",
+    "category": "Niche Scholarship",
+    "amount": "$500",
+    "deadline": "2026-10-31",
+    "eligibility": "Students",
+    "summary": "Supports undergraduates writing a thesis or capstone project on pollinator health, apiculture or habitat restoration. Includes a one-year society membership.",
+    "apply_url": "https://example.org/grants/pollinator-scholarship"
+  },
+  {
+    "id": "g010",
+    "title": "Indie Game Prototype Sprint Grant",
+    "organization": "Pixel Hearth Studio Fund",
+    "category": "Project Micro-Grant",
+    "amount": "$1,000 – $3,000",
+    "deadline": "2026-11-20",
+    "eligibility": "Creators & Builders",
+    "summary": "Funds a 6-week sprint to turn a game idea into a playable prototype. Grantees join a monthly online showcase and receive feedback from working designers.",
+    "apply_url": "https://example.org/grants/indie-game-sprint"
+  }
+]

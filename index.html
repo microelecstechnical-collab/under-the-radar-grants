@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Under-the-Radar Stipend &amp; Micro-Grant Finder</title>
+  <meta name="description" content="A curated directory of hidden stipends, travel grants and micro-funding for students, researchers and creators." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (CDN, no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            page: '#FAFAF9',
+            ink: '#0F172A',
+            line: '#E2E8F0',
+            brand: { DEFAULT: '#059669', dark: '#047857', light: '#ECFDF5' },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-page text-ink font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- ===== Header ===== -->
+  <header class="border-b border-line bg-white/80 backdrop-blur sticky top-0 z-20">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="./" class="flex items-center gap-2 font-heading font-extrabold text-lg tracking-tight">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-brand text-white text-sm">UR</span>
+        <span class="hidden sm:inline">Under-the-Radar <span class="text-brand">Grants</span></span>
+      </a>
+      <!-- Paste your custom Google Form link in the href below (e.g. https://forms.gle/your-form-id) -->
+      <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-brand-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 transition">
+        Submit a Grant
+      </a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- ===== Hero ===== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-10 grid lg:grid-cols-[1.15fr_0.85fr] gap-10 items-center">
+      <div>
+      <p class="text-xs font-semibold uppercase tracking-widest text-brand mb-3">Curated funding directory</p>
+      <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight max-w-3xl">
+        Hidden Stipends, Travel Grants &amp; Micro-Funding
+      </h1>
+      <p class="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl">
+        Small, overlooked funding pots for students, researchers and independent builders, sorted by the deadline that's coming up next.
+      </p>
+
+      <dl class="mt-8 grid grid-cols-3 gap-3 max-w-xl">
+        <div class="rounded-xl border border-line bg-white p-4">
+          <dt class="text-xs font-medium text-slate-500">Open now</dt>
+          <dd id="stat-active" class="mt-1 font-heading font-extrabold text-2xl text-brand">–</dd>
+        </div>
+        <div class="rounded-xl border border-line bg-white p-4">
+          <dt class="text-xs font-medium text-slate-500">Closing in 60 days</dt>
+          <dd id="stat-soon" class="mt-1 font-heading font-extrabold text-2xl">–</dd>
+        </div>
+        <div class="rounded-xl border border-line bg-white p-4">
+          <dt class="text-xs font-medium text-slate-500">Total listed</dt>
+          <dd id="stat-total" class="mt-1 font-heading font-extrabold text-2xl">–</dd>
+        </div>
+      </dl>
+      </div>
+
+      <!-- Hero photo collage -->
+      <div class="relative hidden sm:block">
+        <div class="absolute -top-4 -right-4 h-full w-full rounded-3xl bg-brand/10" aria-hidden="true"></div>
+        <img src="images/hero-students.jpg" alt="Students working together around a table with laptops"
+             class="relative w-full aspect-[4/3] object-cover rounded-3xl border border-line shadow-lg" />
+        <img src="images/airplane-wing.jpg" alt="View of an airplane wing above the clouds"
+             class="absolute -bottom-6 -left-6 w-40 lg:w-48 aspect-[4/3] object-cover rounded-2xl border-4 border-white shadow-xl" />
+        <div class="absolute top-5 left-5 rounded-xl bg-white/95 px-3 py-2 shadow-md backdrop-blur">
+          <p class="text-[11px] font-medium text-slate-500">Next deadline</p>
+          <p id="hero-next" class="font-heading font-extrabold text-brand leading-tight">–</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Filters ===== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="rounded-2xl border border-line bg-white p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col md:flex-row gap-3">
+          <label class="relative flex-1">
+            <span class="sr-only">Search grants</span>
+            <svg class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5" stroke-linecap="round"></path>
+            </svg>
+            <input id="search" type="search" placeholder="Search by title, organization or keyword…"
+                   class="w-full rounded-lg border border-line bg-page pl-9 pr-3 py-2.5 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand" />
+          </label>
+          <label class="md:w-60">
+            <span class="sr-only">Eligibility</span>
+            <select id="eligibility"
+                    class="w-full rounded-lg border border-line bg-page px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand/40 focus:border-brand">
+              <option value="All">Eligibility: All</option>
+              <option value="Students">Students</option>
+              <option value="Researchers">Researchers</option>
+              <option value="Creators &amp; Builders">Creators &amp; Builders</option>
+              <option value="Global">Global</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div id="category-pills" class="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+            <!-- Pills rendered by app.js -->
+          </div>
+          <label class="inline-flex items-center gap-2 text-sm text-slate-600 cursor-pointer select-none">
+            <input id="show-expired" type="checkbox" class="h-4 w-4 rounded border-line text-brand accent-emerald-600 focus:ring-brand" />
+            Show expired grants
+          </label>
+        </div>
+      </div>
+
+      <p id="result-count" class="mt-4 text-sm text-slate-500" aria-live="polite"></p>
+    </section>
+
+    <!-- ===== Results ===== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-4 pb-16">
+      <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Empty state -->
+      <div id="empty-state" class="hidden rounded-2xl border border-dashed border-line bg-white px-6 py-14 text-center">
+        <p class="font-heading font-bold text-lg">No grants match those filters</p>
+        <p class="mt-1 text-sm text-slate-500">Try a different keyword, or widen the category and eligibility filters.</p>
+        <button id="reset-filters" type="button"
+                class="mt-5 inline-flex items-center rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-dark transition">
+          Reset Filters
+        </button>
+      </div>
+
+      <!-- Load error -->
+      <div id="error-state" class="hidden rounded-2xl border border-red-200 bg-red-50 px-6 py-10 text-center text-sm text-red-700"></div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 text-xs text-slate-500 flex flex-col sm:flex-row gap-2 justify-between">
+      <span>Under-the-Radar Stipend &amp; Micro-Grant Finder</span>
+      <span>Always confirm details and deadlines on the funder's official page.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
